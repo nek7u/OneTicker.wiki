@@ -21,6 +21,8 @@
 
 <details><summary>more previews</summary>
 
+![preview02](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/preview02.png)
+
 ![themes.png](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/themes.png)
 
 ![contextmenus01.png](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/contextmenus01.png)
