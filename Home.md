@@ -35,6 +35,11 @@
 
 ## Download
 
+
+
+> 💡 The default location of the skin installed    
+> &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OneTicker`  
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog
