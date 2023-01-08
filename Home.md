@@ -1,1 +1,49 @@
-Welcome to the OneTicker wiki!
+[![Windows](https://raw.githubusercontent.com/nek7u/OneTicker/master/wiki/images/misc/badge-windows10-11.svg)](#) [![Rainmeter](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/badge-rainmeter44gt.svg)](https://www.rainmeter.net/) [![](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/badge-scalableskin.svg)](#) 
+
+<p><br></p>
+
+## OneTicker
+
+![preview](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/oneticker.preview.gif)
+
+**What is OneTicker?**
+* OneTicker is a [Rainmeter](https://www.rainmeter.net) skin for Microsoft Windows.  
+* It displays **Date and Time**, **Web feed**, **Weather** and **Local text file**.  
+
+**What isn't OneTicker?**
+* It is not a stock ticker.
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
+## Download
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
+## Changelog
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
+## Acknowledgments
+
+**App**
+* [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
+
+**Plugins**
+* [ActionTimer](https://docs.rainmeter.net/manual/plugins/actiontimer/), [RunCommand](https://docs.rainmeter.net/manual/plugins/runcommand/) by [Brian](https://github.com/brianferguson)
+* [ConfigActive](https://forum.rainmeter.net/viewtopic.php?t=28720), [Speech](https://forum.rainmeter.net/viewtopic.php?t=31161) by [jsmorley](https://github.com/jsmorley)
+* [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
+
+**Addon**
+* [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (64 bit) by [NirSoft](https://www.nirsoft.net), SHA256 `7160db2b7a6680480e64f0845512d203a575f807831faf9a652aaef0988f876c`  
+* filever.exe (32 bit) by Microsoft, SHA256 `FF361B98D12F9E1B0F16AAF6248C0431BBDA7AA49912521C6865DFE68C675F30`
+
+**Fonts**
+* [tabler Icons](https://github.com/tabler/tabler-icons), [Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons), [Roboto](https://fonts.google.com/specimen/Roboto)
+
+**Code**
+* [Advanced custom skin context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)
+* [Win10 AppliedDPI Registry Value for Scaling (Single Monitor)](https://forum.rainmeter.net/viewtopic.php?t=31395) by [eclectic-tech](https://www.deviantart.com/eclectic-tech)
+* Easing math functions by [https://easings.net](https://easings.net)
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
