@@ -15,6 +15,22 @@
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
+**Preview**  
+
+![preview01](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/preview01.png)
+
+<details><summary>more previews</summary>
+
+![themes.png](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/themes.png)
+
+![contextmenus01.png](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/contextmenus01.png)
+
+![contextmenus02.png](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/contextmenus02.png)
+
+</details>
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
+
 ## Download
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
