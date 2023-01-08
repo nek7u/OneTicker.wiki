@@ -19,9 +19,9 @@
 
 ![preview01](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/preview01.png)
 
-<details><summary>more previews</summary>
-
 ![preview02](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/preview02.png)
+
+<details><summary>more previews</summary>
 
 ![themes.png](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/themes.png)
 
