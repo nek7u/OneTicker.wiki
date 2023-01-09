@@ -11,6 +11,7 @@
 * It displays **Date and Time**, **Web feed**, **Weather** and **Local text file**.  
 
 **What isn't OneTicker?**
+* It is not a clock.
 * It is not a stock ticker.
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
