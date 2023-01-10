@@ -12,9 +12,9 @@
 * It displays several Web feeds in OneTicker.
 
 **What isn't OneTicker?**
-* It is not an RSS reader.
 * It is not a clock.
 * It is not a stock ticker.
+* It does not have an RSS reader functionality.
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
