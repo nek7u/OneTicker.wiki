@@ -9,7 +9,7 @@
 **What is OneTicker?**
 * OneTicker is a [Rainmeter](https://www.rainmeter.net) skin for Microsoft Windows.  
 * It displays **Date and Time**, **Web feed**, **Weather** and **Local text file**.  
-* It displays several Web feeds in one ticker.
+* It displays several Web feeds in OneTicker.
 
 **What isn't OneTicker?**
 * It is not an RSS reader.
