@@ -11,6 +11,7 @@
 * It displays **Date and Time**, **Web feed**, **Weather** and **Local text file**.  
 
 **What isn't OneTicker?**
+* It is not an RSS reader.
 * It is not a clock.
 * It is not a stock ticker.
 
