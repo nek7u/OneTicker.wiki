@@ -41,6 +41,9 @@
 > 💡 The default location of the skin installed    
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OneTicker`  
 
+> 💡 If you are using a high resolution monitors like 2560x1440(WQHD), 3840x2160(4K), you need to follow the few steps.  
+> See [Excluding the Rainmeter.exe from Windows automatic scaling](https://github.com/nek7u/OneTicker/wiki/4.-How-to#windows-scaling)
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog
