@@ -36,7 +36,10 @@
 
 ## Download
 
+📦 [OneTicker.rmskin](https://github.com/nek7u/OneTicker/releases/latest/download/OneTicker.rmskin) (2.3 MB, GitHub.com)  
+SHA256 `1361db5199044900899f63767b23494022f3d59e55c9b72240edcc7cef5860d7`  
 
+<p><br></p>
 
 > 💡 The default location of the skin installed    
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OneTicker`  
@@ -47,6 +50,9 @@
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog
+
+* 2023-01-11 (YYYY-MM-DD)  
+  * Initial Release.
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
@@ -59,6 +65,10 @@
 * [ActionTimer](https://docs.rainmeter.net/manual/plugins/actiontimer/), [RunCommand](https://docs.rainmeter.net/manual/plugins/runcommand/) by [Brian](https://github.com/brianferguson)
 * [ConfigActive](https://forum.rainmeter.net/viewtopic.php?t=28720), [Speech](https://forum.rainmeter.net/viewtopic.php?t=31161) by [jsmorley](https://github.com/jsmorley)
 * [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
+
+**Library**
+* [xml2lua](https://github.com/manoelcampos/xml2lua) by [manoelcampos](https://github.com/manoelcampos)  
+* [json.lua](https://github.com/rxi/json.lua) by [rxi](https://github.com/rxi)  
 
 **Addon**
 * [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (64 bit) by [NirSoft](https://www.nirsoft.net), SHA256 `7160db2b7a6680480e64f0845512d203a575f807831faf9a652aaef0988f876c`  
