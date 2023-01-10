@@ -1,4 +1,4 @@
-[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OneTicker?include_prereleases&label=OneTicker&style=social)](https://github.com/nek7u/OneTicker/releases/latest/download/SnipAndPinToScreen.rmskin)  
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OneTicker?include_prereleases&label=OneTicker&style=social)](https://github.com/nek7u/OneTicker/releases/latest/download/OneTicker.rmskin)  
 
 * [Home](https://github.com/nek7u/OneTicker/wiki)  
 * [Download](https://github.com/nek7u/OneTicker/wiki#download)
