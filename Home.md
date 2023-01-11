@@ -74,7 +74,8 @@ SHA256 `1361db5199044900899f63767b23494022f3d59e55c9b72240edcc7cef5860d7`
 * filever.exe (32 bit) by Microsoft, SHA256 `FF361B98D12F9E1B0F16AAF6248C0431BBDA7AA49912521C6865DFE68C675F30`
 
 **Fonts**
-* [tabler Icons](https://github.com/tabler/tabler-icons), [Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons), [Roboto](https://fonts.google.com/specimen/Roboto)
+* [tabler Icons](https://github.com/tabler/tabler-icons) by [Paweł Kuna](https://github.com/codecalm)
+* [Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons), [Roboto](https://fonts.google.com/specimen/Roboto) by Google
 
 **Code**
 * [Advanced custom skin context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)
