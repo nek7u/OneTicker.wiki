@@ -17,8 +17,6 @@
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
-**Preview**  
-
 ![preview](https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/home/preview.gif)
 
 <details><summary>more previews</summary>
