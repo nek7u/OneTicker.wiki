@@ -61,6 +61,7 @@ SHA256 `1361db5199044900899f63767b23494022f3d59e55c9b72240edcc7cef5860d7`
 **Plugins**
 * [ActionTimer](https://docs.rainmeter.net/manual/plugins/actiontimer/), [RunCommand](https://docs.rainmeter.net/manual/plugins/runcommand/) by [Brian](https://github.com/brianferguson)
 * [ConfigActive](https://forum.rainmeter.net/viewtopic.php?t=28720), [Speech](https://forum.rainmeter.net/viewtopic.php?t=31161) by [jsmorley](https://github.com/jsmorley)
+* [ConfigActive](https://forum.rainmeter.net/viewtopic.php?t=28720) by [TheAzack9](https://github.com/TheAzack9)  
 * [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
 
 **Library**
