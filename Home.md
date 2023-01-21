@@ -48,10 +48,9 @@ SHA256 `f6324cc8b1ec897a8dc5aebe996b7b516524f6818d9c48e5a1e1335dac79d2e7`
 
 ## Changelog
 * 2023-01-21 (YYYY-MM-DD)   
-  * Added: Validity period settings for Web feed.<br>**Menu > Settings > Web feed time range**
-
-  * Changed: Blocking Web feed, Speech pattern matching method are used by regular expression.
-  * Removed: Removed Roboto font.
+  * Added Validity period settings for Web feed.<br>**Menu > Settings > Web feed time range**
+  * Changed Blocking Web feed, Speech pattern matching method are used by regular expression.
+  * Removed Roboto font.
 
 * 2023-01-11 (YYYY-MM-DD)  
   * Initial Release.
