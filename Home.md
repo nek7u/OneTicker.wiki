@@ -79,7 +79,7 @@ SHA256 `f6324cc8b1ec897a8dc5aebe996b7b516524f6818d9c48e5a1e1335dac79d2e7`
 
 **Fonts**
 * [tabler Icons](https://github.com/tabler/tabler-icons) by [Paweł Kuna](https://github.com/codecalm)
-* [Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons), [Roboto](https://fonts.google.com/specimen/Roboto) by Google
+* [Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons) by Google
 
 **Code**
 * [Advanced custom skin context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)
