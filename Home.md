@@ -38,8 +38,16 @@ SHA256 `f6324cc8b1ec897a8dc5aebe996b7b516524f6818d9c48e5a1e1335dac79d2e7`
 
 <p><br></p>
 
-> 💡 The default location of the skin installed    
+> 📝 [Adding Web feed URL, Weather location, Date and Time, Local text file](https://github.com/nek7u/OneTicker/wiki/4.-How-to#quick-guide)
+
+> 💡 The default location of the skin installed  
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OneTicker`  
+> &nbsp;&nbsp;&nbsp;Data Source files are saved in the  
+> &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OneTicker\Sources`  
+
+> ⚙️ Settings are saved in  
+> &nbsp;&nbsp;`OneTicker\Config.inc`  
+> &nbsp;&nbsp;`OneTicker\@Resources\Languages\Preferences.#LOCALE_NAME#.inc`  
 
 > 💡 If you are using a high resolution monitors like 2560x1440(WQHD), 3840x2160(4K), you might need to follow the few steps.  
 > See [Excluding the Rainmeter.exe from Windows automatic scaling](https://github.com/nek7u/OneTicker/wiki/4.-How-to#windows-scaling)
