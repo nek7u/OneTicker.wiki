@@ -34,7 +34,7 @@
 ## Download
 
 📦 [OneTicker.rmskin](https://github.com/nek7u/OneTicker/releases/latest/download/OneTicker.rmskin) (1.23 MB, GitHub.com)  
-SHA256 `a36cd9b858b62dd4dd838a72b22ae7e1a47ba36cf1b702345ca181dffc243d58`  
+SHA256 `292c8d34c7b7ec5b6bc02fc83272926cb8e8d485f34150b7c364c2160da892be`  
 
 <p><br></p>
 
