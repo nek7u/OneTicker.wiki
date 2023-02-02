@@ -34,7 +34,7 @@
 ## Download
 
 📦 [OneTicker.rmskin](https://github.com/nek7u/OneTicker/releases/latest/download/OneTicker.rmskin) (1.23 MB, GitHub.com)  
-SHA256 `f6324cc8b1ec897a8dc5aebe996b7b516524f6818d9c48e5a1e1335dac79d2e7`  
+SHA256 `a36cd9b858b62dd4dd838a72b22ae7e1a47ba36cf1b702345ca181dffc243d58`  
 
 <p><br></p>
 
@@ -55,12 +55,15 @@ SHA256 `f6324cc8b1ec897a8dc5aebe996b7b516524f6818d9c48e5a1e1335dac79d2e7`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog
-* 2023-01-21 (YYYY-MM-DD)   
+* 2023-02-02 (YYYY-MM-DD)  
+  * Fixed a possible WebParser stop working while skin first loading.
+
+* 2023-01-21  
   * Added Validity period settings for Web feed.<br>**Menu > Settings > Web feed time range**
   * Changed Blocking Web feed, Speech pattern matching method are used by regular expression.
   * Removed [Roboto](https://fonts.google.com/specimen/Roboto) font.
 
-* 2023-01-11 (YYYY-MM-DD)  
+* 2023-01-11  
   * Initial Release.
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
