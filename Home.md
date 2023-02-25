@@ -33,8 +33,8 @@
 
 ## Download
 
-📦 [OneTicker.rmskin](https://github.com/nek7u/OneTicker/releases/latest/download/OneTicker.rmskin) (1.23 MB, GitHub.com)  
-SHA256 `292c8d34c7b7ec5b6bc02fc83272926cb8e8d485f34150b7c364c2160da892be`  
+📦 [OneTicker.rmskin](https://github.com/nek7u/OneTicker/releases/latest/download/OneTicker.rmskin) (1.42 MB, GitHub.com)  
+SHA256 `365ec734a22ca915ddd46d2d4c67841fb8d712b82b53857e3aab9b84b454cdf3`  
 
 <p><br></p>
 
@@ -55,7 +55,10 @@ SHA256 `292c8d34c7b7ec5b6bc02fc83272926cb8e8d485f34150b7c364c2160da892be`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog
-* 2023-02-02 (YYYY-MM-DD)  
+* 2023-02-26 (YYYY-MM-DD)  
+  * Added language files for weather conditions.
+
+* 2023-02-02  
   * Fixed a possible WebParser stop working while skin first loading.
 
 * 2023-01-21  
@@ -78,6 +81,7 @@ SHA256 `292c8d34c7b7ec5b6bc02fc83272926cb8e8d485f34150b7c364c2160da892be`
 * [Speech](https://forum.rainmeter.net/viewtopic.php?t=31161) by [jsmorley](https://github.com/jsmorley)
 * [ConfigActive](https://forum.rainmeter.net/viewtopic.php?t=28720) by [jsmorley](https://github.com/jsmorley) and [TheAzack9](https://github.com/TheAzack9)  
 * [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
+* [Focus](https://forum.rainmeter.net/viewtopic.php?t=37989) by [death.crafter](https://github.com/deathcrafter)
 
 **Library**
 * [xml2lua](https://github.com/manoelcampos/xml2lua) by [manoelcampos](https://github.com/manoelcampos)  
