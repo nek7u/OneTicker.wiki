@@ -33,8 +33,8 @@
 
 ## Download
 
-📦 [OneTicker.rmskin](https://github.com/nek7u/OneTicker/releases/latest/download/OneTicker.rmskin) (1.42 MB, GitHub.com)  
-SHA256 `365ec734a22ca915ddd46d2d4c67841fb8d712b82b53857e3aab9b84b454cdf3`  
+📦 [OneTicker.rmskin](https://github.com/nek7u/OneTicker/releases/latest/download/OneTicker.rmskin) (1.54 MB, GitHub.com)  
+SHA256 `8b234cf6d52754f69c6a510f729bd2772aada0f5d3c5ff0ef3b698ebc624bfdd`  
 
 <p><br></p>
 
@@ -55,7 +55,12 @@ SHA256 `365ec734a22ca915ddd46d2d4c67841fb8d712b82b53857e3aab9b84b454cdf3`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog
-* 2023-02-26 (YYYY-MM-DD)  
+* 2023-03-16 (YYYY-MM-DD)  
+  * Added Menu > Styles > Padding top/Padding bottom
+  * Added Menu > Menu icon > new icons
+  * Update language files.
+
+* 2023-02-26  
   * Added language files for weather conditions.
 
 * 2023-02-02  
