@@ -59,7 +59,7 @@ SHA256 `9dc02dc2fd86b8ee9af4a006ac013de4819cf35cf6d2bfa6368432c003c0f792`
   * Tweaks
   * Update language files.
 
-* 2023-03-16 (YYYY-MM-DD)  
+* 2023-03-16  
   * Added Menu > Styles > Padding top/Padding bottom
   * Added Menu > Menu icon > new icons
   * Update language files.
