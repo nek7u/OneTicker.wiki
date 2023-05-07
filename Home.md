@@ -33,8 +33,8 @@
 
 ## Download
 
-📦 [OneTicker.rmskin](https://github.com/nek7u/OneTicker/releases/latest/download/OneTicker.rmskin) (1.66 MB, GitHub.com)  
-SHA256 `9dc02dc2fd86b8ee9af4a006ac013de4819cf35cf6d2bfa6368432c003c0f792`  
+📦 [OneTicker.rmskin](https://github.com/nek7u/OneTicker/releases/latest/download/OneTicker.rmskin) (1.69 MB, GitHub.com)  
+SHA256 `fa4912fe22e1d3917afd69fa348ef680ab1421769f1c0a79c7bdf2f4467452a5`  
 
 <p><br></p>
 
@@ -55,9 +55,17 @@ SHA256 `9dc02dc2fd86b8ee9af4a006ac013de4819cf35cf6d2bfa6368432c003c0f792`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
 ## Changelog
-* 2023-04-07 (YYYY-MM-DD)  
+* 2023-05-07 (YYYY-MM-DD)  
+  * Added Installed font selector. Menu > Styles > Font > more...
+  * Update language files.
+
+* 2023-04-07 
   * Tweaks
   * Update language files.
+
+<details><summary>more...</summary>
+
+<p><br></p>
 
 * 2023-03-16  
   * Added Menu > Styles > Padding top/Padding bottom
@@ -77,6 +85,8 @@ SHA256 `9dc02dc2fd86b8ee9af4a006ac013de4819cf35cf6d2bfa6368432c003c0f792`
 
 * 2023-01-11  
   * Initial Release.
+
+</details>
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
@@ -103,10 +113,11 @@ SHA256 `9dc02dc2fd86b8ee9af4a006ac013de4819cf35cf6d2bfa6368432c003c0f792`
 **Fonts**
 * [tabler Icons](https://github.com/tabler/tabler-icons) by [Paweł Kuna](https://github.com/codecalm)
 
-**Code**
+**Code & Techniques**
 * [Advanced custom skin context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)
 * [Win10 AppliedDPI Registry Value for Scaling (Single Monitor)](https://forum.rainmeter.net/viewtopic.php?t=31395) by [eclectic-tech](https://www.deviantart.com/eclectic-tech)
 * Easing math functions by [https://easings.net](https://easings.net)
+* [#CURRENTSECTION# as a variable](https://forum.rainmeter.net/viewtopic.php?t=37787) by [Active Colors](https://www.deviantart.com/activecolors)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
