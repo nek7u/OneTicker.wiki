@@ -34,7 +34,7 @@
 ## Download
 
 📦 [OneTicker.rmskin](https://github.com/nek7u/OneTicker/releases/latest/download/OneTicker.rmskin) (1.69 MB, GitHub.com)  
-SHA256 `fa4912fe22e1d3917afd69fa348ef680ab1421769f1c0a79c7bdf2f4467452a5`  
+SHA256 `cccc3508aaa45e3074c331299721749d28bf472d8c6ca1163bb64b6cc708c483`  
 
 <p><br></p>
 
@@ -54,18 +54,23 @@ SHA256 `fa4912fe22e1d3917afd69fa348ef680ab1421769f1c0a79c7bdf2f4467452a5`
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OneTicker/main/wiki/images/misc/arrow_up.svg" /></a></p>
 
-## Changelog
-* 2023-05-07 (YYYY-MM-DD)  
-  * Added Installed font selector. Menu > Styles > Font > more...
-  * Update language files.
+## Changelog  
+* 2023-05-14 (YYYY-MM-DD)  
+  * Updated font selector.
+  * Updated language files.
 
-* 2023-04-07 
-  * Tweaks
+* 2023-05-07  
+  * Added Installed font selector. Menu > Styles > Font > more...
   * Update language files.
 
 <details><summary>more...</summary>
 
 <p><br></p>
+
+
+* 2023-04-07 
+  * Tweaks
+  * Update language files.
 
 * 2023-03-16  
   * Added Menu > Styles > Padding top/Padding bottom
