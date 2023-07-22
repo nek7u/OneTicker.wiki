@@ -40,7 +40,10 @@ SHA256 `ae462321e0998a5a3a54f1ad24839545cc141fc3af4626cf2b145eab49f9bd91`
 
 > 📝 [Adding Web feed URL, Weather location, Date and Time, Local text file](https://github.com/nek7u/OneTicker/wiki/4.-How-to#quick-guide)
 
-> 💡 The default location of the skin installed  
+> 💡 Skin scaling  
+> &nbsp;&nbsp;Menu > Settings > Skin scaling >  
+
+> 📍 The default location of the skin installed  
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OneTicker`  
 > &nbsp;&nbsp;&nbsp;Data Source files are saved in the  
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OneTicker\Sources`  
