@@ -118,7 +118,7 @@ SHA256 `ae462321e0998a5a3a54f1ad24839545cc141fc3af4626cf2b145eab49f9bd91`
 * [xml2lua](https://github.com/manoelcampos/xml2lua) by [manoelcampos](https://github.com/manoelcampos)  
 * [json.lua](https://github.com/rxi/json.lua) by [rxi](https://github.com/rxi)  
 
-**Addon**
+**Addons**
 * [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (64 bit) by [NirSoft](https://www.nirsoft.net), SHA256 `7160db2b7a6680480e64f0845512d203a575f807831faf9a652aaef0988f876c`  
 * filever.exe (32 bit) by Microsoft, SHA256 `FF361B98D12F9E1B0F16AAF6248C0431BBDA7AA49912521C6865DFE68C675F30`
 
